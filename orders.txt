@@ -1,0 +1,11 @@
+Customer: Gogo | Phone: 7382743677
+Address: vellore
+Restaurant: Burger Hub
+  - French Fries x 4
+  - Coke x 4
+----------------------------------------
+Customer: Gargi | Phone: 78934556XX
+Address: vit vellore ladies hostel
+Restaurant: Sushi World
+  - Spicy Tuna Roll x 3
+----------------------------------------
